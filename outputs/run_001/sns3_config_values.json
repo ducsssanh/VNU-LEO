@@ -1,0 +1,25 @@
+{
+  "thresholds": {
+    "min_elevation_deg_for_ut": 10.0,
+    "min_acceptable_antenna_gain_db": 48.0,
+    "sinr_detection_threshold_db": 10.0,
+    "number_closest_sats": 2
+  },
+  "qos": {
+    "delay_max_ms_one_way": 50.0,
+    "r_fwd_min_mbps": 50.0,
+    "r_rtn_min_mbps": 10.0
+  },
+  "frequencies": {
+    "fwd_feeder_hz": 27500000000.0,
+    "fwd_user_hz": 19700000000.0,
+    "rtn_user_hz": 29500000000.0,
+    "rtn_feeder_hz": 17700000000.0
+  },
+  "bandwidths": {
+    "fwd_feeder_hz": 2000000000.0,
+    "fwd_user_hz": 500000000.0,
+    "rtn_user_hz": 500000000.0,
+    "rtn_feeder_hz": 2000000000.0
+  }
+}

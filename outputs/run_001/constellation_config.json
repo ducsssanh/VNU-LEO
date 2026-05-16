@@ -1,0 +1,10 @@
+{
+  "T": 40,
+  "P": 4,
+  "S": 10,
+  "F": 1,
+  "h_km": 1090.0,
+  "inclination_deg": 30.0,
+  "epoch": "2026-01-01T00:00:00Z",
+  "walker_type": "Walker-Delta"
+}

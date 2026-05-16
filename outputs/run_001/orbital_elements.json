@@ -1,0 +1,324 @@
+{
+  "satellites": [
+    {
+      "sat_id": "VNUSAT-001",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 0.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-002",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 36.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-003",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 72.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-004",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 108.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-005",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 144.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-006",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 180.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-007",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 216.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-008",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 252.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-009",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 288.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-010",
+      "plane_id": 1,
+      "raan_deg": 0.0,
+      "mean_anomaly_deg": 324.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-011",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 9.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-012",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 45.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-013",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 81.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-014",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 117.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-015",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 153.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-016",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 189.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-017",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 225.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-018",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 261.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-019",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 297.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-020",
+      "plane_id": 2,
+      "raan_deg": 90.0,
+      "mean_anomaly_deg": 333.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-021",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 18.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-022",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 54.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-023",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 90.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-024",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 126.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-025",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 162.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-026",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 198.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-027",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 234.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-028",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 270.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-029",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 306.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-030",
+      "plane_id": 3,
+      "raan_deg": 180.0,
+      "mean_anomaly_deg": 342.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-031",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 27.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-032",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 63.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-033",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 99.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-034",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 135.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-035",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 171.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-036",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 207.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-037",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 243.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-038",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 279.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-039",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 315.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    },
+    {
+      "sat_id": "VNUSAT-040",
+      "plane_id": 4,
+      "raan_deg": 270.0,
+      "mean_anomaly_deg": 351.0,
+      "altitude_km": 1090.0,
+      "inclination_deg": 30.0
+    }
+  ]
+}

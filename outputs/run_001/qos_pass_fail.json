@@ -1,0 +1,16 @@
+{
+  "pass_constraints": true,
+  "availability_fraction": 1.0,
+  "geometric_coverage_fraction": 1.0,
+  "max_outage_seconds": 0.0,
+  "max_delay_ms": 20.255852573415343,
+  "min_elevation_margin_deg": 2.3644461588645527e-06,
+  "min_sinr_margin_db": 13.801540529693508,
+  "min_capacity_margin_mbps": 3946.350073838945,
+  "redundancy_fraction": 0.9879013450248832,
+  "min_usable_satellites": 1,
+  "n_grid": 1891,
+  "n_epochs": 1441,
+  "use_gateway_constraint": true,
+  "use_handover_constraint": true
+}
